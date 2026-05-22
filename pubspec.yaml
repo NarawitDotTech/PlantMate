@@ -1,0 +1,57 @@
+name: plant_pal
+description: "A fully functional AI-powered plant care application."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  
+  # Backend & Auth
+  supabase_flutter: ^2.5.0
+  
+  # Networking
+  dio: ^5.4.2
+  geolocator: ^11.1.0
+  
+  # Environment Variables
+  flutter_dotenv: ^5.1.0
+  
+  # IoT
+  mqtt_client: ^10.11.11
+  
+  # Camera & Images
+  camera: ^0.10.5+9
+  image_picker: ^1.1.1
+  
+  # UI & Routing
+  go_router: ^14.0.0
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10
+  flutter_markdown: ^0.7.4
+  
+  # Utils
+  json_annotation: ^4.8.1
+  freezed_annotation: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.9
+  freezed: ^2.5.2
+  json_serializable: 6.8.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
